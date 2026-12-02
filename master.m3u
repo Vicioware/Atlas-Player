@@ -41,6 +41,8 @@ http://190.108.83.69:8000/play/a02v/index.m3u8
 http://190.108.83.69:8000/play/a07r/index.m3u8
 #EXTINF:-1 group-title="-",Cartoon Network HD
 http://190.108.83.69:8000/play/a08g/index.m3u8
+#EXTINF:-1 group-title="-",Cartoonito
+http://190.108.83.69:8000/play/a0d9/index.m3u8
 #EXTINF:-1 group-title="-",Cinecanal HD
 http://190.108.83.69:8000/play/a048/index.m3u8
 #EXTINF:-1 group-title="-",Cinemax
@@ -150,7 +152,7 @@ http://190.108.83.69:8000/play/a072/index.m3u8
 #EXTINF:-1 group-title="-",HGTV
 http://190.108.83.69:8000/play/a02f/index.m3u8
 #EXTINF:-1 group-title="-",HOLA TV HD
-http://190.108.83.69:8000/play/a073/index.m3u8
+http://190.108.83.69:8000/play/a0d8/index.m3u8
 #EXTINF:-1 group-title="-",HTV
 http://190.108.83.69:8000/play/a00q/index.m3u8
 #EXTINF:-1 group-title="-",History 2
@@ -228,7 +230,7 @@ http://190.108.83.69:8000/play/a0cj/index.m3u8
 #EXTINF:-1 group-title="-",Sony Movies
 http://190.108.83.69:8000/play/a08j/index.m3u8
 #EXTINF:-1 group-title="-",Space HD
-http://190.108.83.69:8000/play/a04e/index.m3u8
+http://190.108.83.69:8000/play/a0da/index.m3u8
 #EXTINF:-1 group-title="-",Stingray Concerts HD
 http://190.108.83.69:8000/play/a00d/index.m3u8
 #EXTINF:-1 group-title="-",Studio Universal HD
