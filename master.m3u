@@ -29,6 +29,8 @@ http://190.108.83.69:8000/play/a0al/index.m3u8
 http://190.108.83.69:8000/play/a040/index.m3u8
 #EXTINF:-1 group-title="-",Baby TV
 http://190.108.83.69:8000/play/a022/index.m3u8
+#EXTINF:-1 group-title="-",CCTV-CGTN
+http://190.108.83.69:8000/play/a07h/index.m3u8
 #EXTINF:-1 group-title="-",CHV HD
 http://190.108.83.69:8000/play/a03g/index.m3u8
 #EXTINF:-1 group-title="-",CNN Espanol
@@ -129,8 +131,6 @@ http://190.108.83.69:8000/play/a09a/index.m3u8
 http://190.108.83.69:8000/play/a092/index.m3u8
 #EXTINF:-1 group-title="-",H- GOURMET HD
 http://190.108.83.69:8000/play/a0d2/index.m3u8
-#EXTINF:-1 group-title="-",HBO 2
-http://190.108.83.69:8000/play/a0cx/index.m3u8
 #EXTINF:-1 group-title="-",HBO Family HD
 http://190.108.83.69:8000/play/a03x/index.m3u8
 #EXTINF:-1 group-title="-",HBO HD
@@ -267,12 +267,14 @@ http://190.108.83.69:8000/play/a02e/index.m3u8
 http://190.108.83.69:8000/play/a031/index.m3u8
 #EXTINF:-1 group-title="-",USA
 http://190.108.83.69:8000/play/a00v/index.m3u8
-#EXTINF:-1 group-title="-",Universal Cinema SD
-http://190.108.83.69:8000/play/a0cz/index.m3u8
-#EXTINF:-1 group-title="-",Universal Comedy SD
-http://190.108.83.69:8000/play/a0d0/index.m3u8
-#EXTINF:-1 group-title="-",Universal Premiere SD
-http://190.108.83.69:8000/play/a0cy/index.m3u8
+#EXTINF:-1 group-title="-",Unicanal HD
+http://190.108.83.69:8000/play/a0f7/index.m3u8
+#EXTINF:-1 group-title="-",Universal Comedy HD
+http://190.108.83.69:8000/play/a0fo/index.m3u8
+#EXTINF:-1 group-title="-",Universal Crime HD
+http://190.108.83.69:8000/play/a0fp/index.m3u8
+#EXTINF:-1 group-title="-",Univision HD
+http://190.108.83.69:8000/play/a0fc/index.m3u8
 #EXTINF:-1 group-title="-",Venus
 http://190.108.83.69:8000/play/a013/index.m3u8
 #EXTINF:-1 group-title="-",Via X Esports
