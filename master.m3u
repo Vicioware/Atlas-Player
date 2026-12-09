@@ -123,8 +123,6 @@ http://190.108.83.69:8000/play/a097/index.m3u8
 http://190.108.83.69:8000/play/a0cq/index.m3u8
 #EXTINF:-1 group-title="-",H ATV+ HD
 http://190.108.83.69:8000/play/a0cp/index.m3u8
-#EXTINF:-1 group-title="-",H LATELE HD
-http://190.108.83.69:8000/play/a0cr/index.m3u8
 #EXTINF:-1 group-title="-",H LATINA HD
 http://190.108.83.69:8000/play/a09a/index.m3u8
 #EXTINF:-1 group-title="-",H TV PERU 
@@ -249,8 +247,6 @@ http://190.108.83.69:8000/play/a047/index.m3u8
 http://190.108.83.69:8000/play/a038/index.m3u8
 #EXTINF:-1 group-title="-",TNT Series HD
 http://190.108.83.69:8000/play/a034/index.m3u8
-#EXTINF:-1 group-title="-",TNT Sports Premiun HD
-http://190.108.83.69:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="-",TVE
 http://190.108.83.69:8000/play/a08m/index.m3u8
 #EXTINF:-1 group-title="-",TVN HD
