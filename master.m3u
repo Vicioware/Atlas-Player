@@ -215,8 +215,6 @@ http://190.108.83.69:8000/play/a06r/index.m3u8
 http://190.108.83.69:8000/play/a05y/index.m3u8
 #EXTINF:-1 group-title="-",R PREMIUM GO
 http://190.108.83.69:8000/play/a082/index.m3u8
-#EXTINF:-1 group-title="-",R PUCALLPA TV
-http://190.108.83.69:8000/play/a05z/index.m3u8
 #EXTINF:-1 group-title="-",R UCAYALINA TV
 http://190.108.83.69:8000/play/a060/index.m3u8
 #EXTINF:-1 group-title="-",RPP
@@ -289,8 +287,6 @@ http://190.108.83.69:8000/play/a07t/index.m3u8
 http://181.119.215.61:8000/play/a05v/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a04w.png",Antena 7- RD
 http://181.119.215.61:8000/play/a04w/index.m3u8?hls
-#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07x.png",BANDA MAX
-http://181.119.215.61:8000/play/a07x/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a059.png",BBC News
 http://181.119.215.61:8000/play/a059/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a05e.png",CERTV
@@ -371,10 +367,10 @@ http://181.119.215.61:8000/play/a04t/index.m3u8?hls
 http://181.119.215.61:8000/play/a07u/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a05d.png",TN 23
 http://181.119.215.61:8000/play/a05d/index.m3u8?hls
-#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a056.png",TNT Novelas
-http://181.119.215.61:8000/play/a056/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a05w.png",TNT Novelas
 http://181.119.215.61:8000/play/a05w/index.m3u8?hls
+#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a056.png",TNT Novelas
+http://181.119.215.61:8000/play/a056/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a05g.png",TV Oriente ESA
 http://181.119.215.61:8000/play/a05g/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a05n.png",TVM25 -  ESA
@@ -387,18 +383,12 @@ http://181.119.215.61:8000/play/a055/index.m3u8?hls
 http://181.119.215.61:8000/play/a04x/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a054.png",Tru TV
 http://181.119.215.61:8000/play/a054/index.m3u8?hls
-#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a087.png",azteca 5 mexico
-http://181.119.215.61:8000/play/a087/index.m3u8?hls
-#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07s.png",azteca 7
-http://181.119.215.61:8000/play/a07s/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07t.png",las estrellas
 http://181.119.215.61:8000/play/a07t/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07w.png",mas tv toto
 http://181.119.215.61:8000/play/a07w/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07q.png",sky la liga
 http://181.119.215.61:8000/play/a07q/index.m3u8?hls
-#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07v.png",tudn
-http://181.119.215.61:8000/play/a07v/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a03i.png",Baby First
 http://181.119.215.61:8000/play/a03i/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a0g0.png",Boomerang
