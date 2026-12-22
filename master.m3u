@@ -29,8 +29,8 @@ http://190.108.83.69:8000/play/a0al/index.m3u8
 http://190.108.83.69:8000/play/a040/index.m3u8
 #EXTINF:-1 group-title="-",Baby TV
 http://190.108.83.69:8000/play/a022/index.m3u8
-#EXTINF:-1 group-title="-",CCTV-CGTN
-http://190.108.83.69:8000/play/a07h/index.m3u8
+#EXTINF:-1 group-title="-",CGTN ESPAÑOL
+http://190.108.83.69:8000/play/a0fs/index.m3u8
 #EXTINF:-1 group-title="-",CHV HD
 http://190.108.83.69:8000/play/a03g/index.m3u8
 #EXTINF:-1 group-title="-",CNN Espanol
@@ -217,6 +217,8 @@ http://190.108.83.69:8000/play/a05y/index.m3u8
 http://190.108.83.69:8000/play/a082/index.m3u8
 #EXTINF:-1 group-title="-",R PUCALLPA TV
 http://190.108.83.69:8000/play/a05z/index.m3u8
+#EXTINF:-1 group-title="-",R UCAYALINA TV
+http://190.108.83.69:8000/play/a060/index.m3u8
 #EXTINF:-1 group-title="-",RPP
 http://190.108.83.69:8000/play/a01a/index.m3u8
 #EXTINF:-1 group-title="-",SONY CHANNEL HD
