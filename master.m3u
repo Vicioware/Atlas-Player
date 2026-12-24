@@ -215,8 +215,6 @@ http://190.108.83.69:8000/play/a06r/index.m3u8
 http://190.108.83.69:8000/play/a05y/index.m3u8
 #EXTINF:-1 group-title="-",R PREMIUM GO
 http://190.108.83.69:8000/play/a082/index.m3u8
-#EXTINF:-1 group-title="-",R PUCALLPA TV
-http://190.108.83.69:8000/play/a05z/index.m3u8
 #EXTINF:-1 group-title="-",R UCAYALINA TV
 http://190.108.83.69:8000/play/a060/index.m3u8
 #EXTINF:-1 group-title="-",RPP
@@ -239,8 +237,6 @@ http://190.108.83.69:8000/play/a074/index.m3u8
 http://190.108.83.69:8000/play/a03z/index.m3u8
 #EXTINF:-1 group-title="-",T NOVA TV
 http://190.108.83.69:8000/play/a07y/index.m3u8
-#EXTINF:-1 group-title="-",T PBO HD
-http://190.108.83.69:8000/play/a05r/index.m3u8
 #EXTINF:-1 group-title="-",TCM
 http://190.108.83.69:8000/play/a00y/index.m3u8
 #EXTINF:-1 group-title="-",TLC
