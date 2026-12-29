@@ -293,6 +293,8 @@ http://181.119.215.61:8000/play/a04w/index.m3u8?hls
 http://181.119.215.61:8000/play/a07x/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a059.png",BBC News
 http://181.119.215.61:8000/play/a059/index.m3u8?hls
+#EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a05e.png",CERTV
+http://181.119.215.61:8000/play/a05e/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a058.png",CNNE
 http://181.119.215.61:8000/play/a058/index.m3u8?hls
 #EXTINF:-1 group-title="-" tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a04y.png",Canal 12 - NI
